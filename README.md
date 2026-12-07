@@ -3,7 +3,7 @@
 I built this lab to practice locking down and securing Linux server. I ran an Ubuntu Server VM on Hyper-V (using the Default Switch) and tested it from my Windows laptop using SSH, Nmap, and Wireshark.
 
 ## What I Was Trying to Do
-Keep it simple: see how exposed the server looked at first, harden it step by step, and test afterward to verify what actually changed.
+see how exposed the server looked at first, harden it step by step, and test afterward to verify what actually changed.
 
 ## My Setup
 * **Server:** Ubuntu Server VM in Hyper-V on the Default Switch (`172.21.197.238`, user `ubuntu`)
