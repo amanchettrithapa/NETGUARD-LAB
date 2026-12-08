@@ -38,7 +38,7 @@ see how exposed the server looked at first, harden it step by step, and test aft
 ## 6. After Hardening: Lynis Score
 * **What I did:** Ran Lynis again (`lynis-after.txt`) and compared it side by side with `lynis-before.txt`.
 * **Why:** See if my changes moved the score.
-* **What happened:** My score went from **63** to **68**. The bump wasn't huge because Lynis checks hundreds of system, kernel, and logging details beyond firewall and SSH basics—which is good context to keep in mind.
+* **What happened:** My score went from **63** to **68**. The bump wasn't huge because Lynis checks hundreds of system, kernel, and logging details beyond firewall and SSH basics—which is good context to keep in mind.This lab covers the basics (updates, firewall, SSH, Fail2ban).Lynis also gives points for many things I did not change, such as kernel settings, file permissions, logging and auditing.
 
 ## References
 * Ubuntu Server & UFW documentation
